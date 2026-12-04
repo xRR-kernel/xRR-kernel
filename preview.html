@@ -3,29 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>xRR banner preview</title>
+<title>xRR profile preview</title>
 <style>
-  body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    background: #888;
-  }
-  section { padding: 40px 24px; }
+  body { margin: 0; font-family: system-ui, sans-serif; }
+  section { padding: 32px 24px; }
   .light { background: #ffffff; }
-  .dark  { background: #0d1117; }
-  img { display: block; width: 100%; max-width: 900px; margin: 0 auto; }
-  p { color: #666; text-align: center; font-size: 13px; margin: 0 0 16px; }
+  .dark { background: #0d1117; }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  img { display: block; width: 100%; }
+  .cards { display: flex; gap: 12px; margin-top: 12px; }
+  .cards img { width: 50%; }
+  p { color: #666; font-size: 13px; margin: 0 0 14px; }
   .dark p { color: #8b949e; }
 </style>
 </head>
 <body>
   <section class="light">
-    <p>GitHub light theme</p>
-    <img src="assets/xrr.svg" alt="xRR banner">
+    <div class="wrap">
+      <p>GitHub light theme</p>
+      <img src="assets/hero-light.svg" alt="xRR hero">
+      <div class="cards">
+        <img src="assets/project-nix-light.svg" alt="NixOS-tarball">
+        <img src="assets/project-termux-light.svg" alt="termux-app-RE">
+      </div>
+    </div>
   </section>
   <section class="dark">
-    <p>GitHub dark theme</p>
-    <img src="assets/xrr.svg" alt="xRR banner">
+    <div class="wrap">
+      <p>GitHub dark theme</p>
+      <img src="assets/hero-dark.svg" alt="xRR hero">
+      <div class="cards">
+        <img src="assets/project-nix-dark.svg" alt="NixOS-tarball">
+        <img src="assets/project-termux-dark.svg" alt="termux-app-RE">
+      </div>
+    </div>
   </section>
 </body>
 </html>
